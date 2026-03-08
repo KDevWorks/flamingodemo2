@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumina Hotel & Spa</title>
+    <meta name="description" content="Experience pure luxury and comfort at Lumina Hotel & Spa.">
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="header" id="header">
+        <div class="container nav-container">
+            <a href="#" class="logo">Lumina</a>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#rooms" class="nav-link">Rooms</a></li>
+                    <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                    <li><a href="#facilities" class="nav-link">Facilities</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <a href="#booking" class="btn btn-primary nav-btn">Book Now</a>
+            <div class="mobile-menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Home / Hero Section -->
+        <section id="home" class="hero"
+            style="background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('assets/luxury_hotel_exterior_1772855981164.png');">
+            <div class="hero-content">
+                <h1 class="hero-title">Experience Pure Luxury</h1>
+                <p class="hero-subtitle">Your perfect stay awaits at Lumina Hotel & Spa</p>
+                <a href="#booking" class="btn btn-primary hero-btn">Book Your Stay</a>
+            </div>
+        </section>
+
+        <!-- Introduction Section -->
+        <section id="intro" class="section intro-section">
+            <div class="container intro-container">
+                <div class="intro-text">
+                    <h2 class="section-title">Welcome to Lumina</h2>
+                    <p>Located in the heart of the city, Lumina Hotel & Spa offers an unparalleled experience of
+                        elegance and comfort. From our beautifully designed rooms to our world-class dining and spa
+                        facilities, every moment of your stay is crafted to perfection.</p>
+                    <a href="#about" class="btn btn-primary">Discover More</a>
+                </div>
+                <div class="intro-image">
+                    <img src="assets/hotel_fine_dining_1772856020343.png" alt="Lumina Hotel Fine Dining">
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Rooms Section -->
+        <section id="rooms" class="section rooms-section">
+            <div class="container">
+                <h2 class="section-title text-center">Featured Rooms</h2>
+                <div class="rooms-grid">
+                    <!-- Room 1 -->
+                    <div class="room-card">
+                        <div class="room-img-wrapper">
+                            <img src="assets/deluxe_hotel_room_1772856001518.png" alt="Deluxe Room" class="room-img">
+                            <div class="room-price">From $299/night</div>
+                        </div>
+                        <div class="room-info">
+                            <h3>Deluxe King Room</h3>
+                            <p>Experience the ultimate comfort with our spacious deluxe room, featuring a king-size bed
+                                and stunning city views.</p>
+                            <ul class="room-features">
+                                <li><i class="fas fa-bed"></i> King Bed</li>
+                                <li><i class="fas fa-wifi"></i> Free WiFi</li>
+                                <li><i class="fas fa-tv"></i> Smart TV</li>
+                            </ul>
+                            <a href="#booking" class="btn btn-primary btn-block">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-center mt-4">
+                    <a href="#rooms-page" class="btn btn-primary">View All Rooms</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Brief Facilities Section (Home) -->
+        <section id="facilities" class="section facilities-section bg-light">
+            <div class="container">
+                <h2 class="section-title text-center">Our Premium Facilities</h2>
+                <div class="facilities-grid">
+                    <div class="facility-card">
+                        <i class="fas fa-wifi facility-icon"></i>
+                        <h3>High-Speed WiFi</h3>
+                        <p>Stay connected with complimentary high-speed internet throughout the hotel.</p>
+                    </div>
+                    <div class="facility-card">
+                        <i class="fas fa-parking facility-icon"></i>
+                        <h3>Valet Parking</h3>
+                        <p>Secure and convenient parking with professional valet service available 24/7.</p>
+                    </div>
+                    <div class="facility-card">
+                        <i class="fas fa-utensils facility-icon"></i>
+                        <h3>Fine Dining</h3>
+                        <p>Experience culinary excellence at our award-winning restaurants.</p>
+                    </div>
+                    <div class="facility-card">
+                        <i class="fas fa-spa facility-icon"></i>
+                        <h3>Luxury Spa</h3>
+                        <p>Rejuvenate your mind and body with our premium spa treatments.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials/Reviews Section -->
+        <section class="section testimonials-section">
+            <div class="container">
+                <h2 class="section-title text-center">Guest Experiences</h2>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <div class="stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="review-text">"Absolutely stunning hotel! The service was impeccable, and the room
+                            exceeded all our expectations. Will definitely return."</p>
+                        <h4 class="guest-name">- Sarah Jenkins</h4>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <p class="review-text">"The fine dining restaurant is out of this world. Highly recommend Lumina
+                            for a luxurious weekend getaway."</p>
+                        <h4 class="guest-name">- Michael Chen</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Rooms Page Section -->
+        <section id="rooms-page" class="section">
+            <div class="container">
+                <div class="text-center">
+                    <h2 class="section-title">Our Accommodations</h2>
+                    <p class="section-subtitle">Choose from our selection of premium rooms and suites.</p>
+                </div>
+
+                <div class="rooms-list">
+                    <!-- Single Room -->
+                    <div class="room-list-item">
+                        <div class="room-list-img">
+                            <img src="assets/deluxe_hotel_room_1772856001518.png" alt="Single Room">
+                        </div>
+                        <div class="room-list-content">
+                            <h3>Classic Single Room</h3>
+                            <p class="price">$149 <span>/ night</span></p>
+                            <p class="desc">Perfect for solo travelers or business trips. Features a cozy single bed,
+                                work desk, and modern amenities.</p>
+                            <ul class="room-features">
+                                <li><i class="fas fa-bed"></i> Single Bed</li>
+                                <li><i class="fas fa-wifi"></i> Free WiFi</li>
+                                <li><i class="fas fa-tv"></i> Smart TV</li>
+                                <li><i class="fas fa-coffee"></i> Coffee Maker</li>
+                            </ul>
+                            <a href="#booking" class="btn btn-primary">Book Room</a>
+                        </div>
+                    </div>
+
+                    <!-- Deluxe Room (Featured) -->
+                    <div class="room-list-item featured">
+                        <div class="room-list-img">
+                            <img src="assets/deluxe_hotel_room_1772856001518.png" alt="Deluxe Room">
+                            <div class="badge">Most Popular</div>
+                        </div>
+                        <div class="room-list-content">
+                            <h3>Deluxe King Room</h3>
+                            <p class="price">$299 <span>/ night</span></p>
+                            <p class="desc">Experience ultimate comfort with our spacious deluxe room, featuring a
+                                king-size bed, stunning city views, and a luxurious bathtub.</p>
+                            <ul class="room-features">
+                                <li><i class="fas fa-bed"></i> King Bed</li>
+                                <li><i class="fas fa-wifi"></i> Free WiFi</li>
+                                <li><i class="fas fa-tv"></i> Smart TV</li>
+                                <li><i class="fas fa-bath"></i> Bathtub</li>
+                            </ul>
+                            <a href="#booking" class="btn btn-primary">Book Room</a>
+                        </div>
+                    </div>
+
+                    <!-- Family Room -->
+                    <div class="room-list-item">
+                        <div class="room-list-img">
+                            <img src="assets/deluxe_hotel_room_1772856001518.png" alt="Family Room">
+                        </div>
+                        <div class="room-list-content">
+                            <h3>Family Suite</h3>
+                            <p class="price">$450 <span>/ night</span></p>
+                            <p class="desc">Ideal for families. Includes two connected bedrooms, a spacious living area,
+                                and special amenities for children.</p>
+                            <ul class="room-features">
+                                <li><i class="fas fa-bed"></i> 2 Queen Beds</li>
+                                <li><i class="fas fa-wifi"></i> Free WiFi</li>
+                                <li><i class="fas fa-gamepad"></i> Game Console</li>
+                                <li><i class="fas fa-couch"></i> Living Area</li>
+                            </ul>
+                            <a href="#booking" class="btn btn-primary">Book Room</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="section bg-light">
+            <div class="container">
+                <div class="text-center">
+                    <h2 class="section-title">Photo Gallery</h2>
+                    <p class="section-subtitle">Take a visual tour of Lumina Hotel & Spa.</p>
+                </div>
+                <div class="gallery-grid">
+                    <img src="assets/luxury_hotel_exterior_1772855981164.png" alt="Hotel Exterior" class="gallery-img">
+                    <img src="assets/deluxe_hotel_room_1772856001518.png" alt="Deluxe Room" class="gallery-img">
+                    <img src="assets/hotel_fine_dining_1772856020343.png" alt="Restaurant" class="gallery-img">
+                    <!-- Reusing images for the grid -->
+                    <img src="assets/deluxe_hotel_room_1772856001518.png" alt="Lobby" class="gallery-img">
+                    <img src="assets/hotel_fine_dining_1772856020343.png" alt="Spa" class="gallery-img">
+                    <img src="assets/luxury_hotel_exterior_1772855981164.png" alt="Pool" class="gallery-img">
+                </div>
+            </div>
+        </section>
+
+        <!-- Detailed Facilities Section -->
+        <section id="facilities-page" class="section">
+            <div class="container">
+                <div class="text-center">
+                    <h2 class="section-title">World-Class Facilities</h2>
+                    <p class="section-subtitle">Everything you need for a perfect stay.</p>
+                </div>
+                <div class="facilities-detailed">
+                    <div class="fac-dtl-item">
+                        <i class="fas fa-wifi"></i>
+                        <div class="fac-info">
+                            <h4>High-Speed WiFi</h4>
+                            <p>Seamless connectivity in your room and all public areas.</p>
+                        </div>
+                    </div>
+                    <div class="fac-dtl-item">
+                        <i class="fas fa-parking"></i>
+                        <div class="fac-info">
+                            <h4>Secure Parking</h4>
+                            <p>24/7 valet parking and secure underground garage.</p>
+                        </div>
+                    </div>
+                    <div class="fac-dtl-item">
+                        <i class="fas fa-utensils"></i>
+                        <div class="fac-info">
+                            <h4>Fine Restaurant</h4>
+                            <p>Award-winning chefs serving international and local cuisine.</p>
+                        </div>
+                    </div>
+                    <div class="fac-dtl-item">
+                        <i class="fas fa-snowflake"></i>
+                        <div class="fac-info">
+                            <h4>Air Conditioning</h4>
+                            <p>Individually controlled climate systems in every room.</p>
+                        </div>
+                    </div>
+                    <div class="fac-dtl-item">
+                        <i class="fas fa-concierge-bell"></i>
+                        <div class="fac-info">
+                            <h4>Room Service</h4>
+                            <p>24/7 dedicated room service with a comprehensive menu.</p>
+                        </div>
+                    </div>
+                    <div class="fac-dtl-item">
+                        <i class="fas fa-swimmer"></i>
+                        <div class="fac-info">
+                            <h4>Infinity Pool</h4>
+                            <p>Rooftop infinity pool with panoramic city views.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="section cta-section">
+            <div class="container cta-container text-center">
+                <h2>Ready for an Unforgettable Stay?</h2>
+                <p>Book your room today and get a complimentary spa voucher.</p>
+                <a href="#booking" class="btn btn-primary cta-btn">Book Now</a>
+            </div>
+        </section>
+
+        <!-- Booking Section -->
+        <section id="booking" class="section booking-section">
+            <div class="container container-booking">
+                <div class="booking-wrapper">
+                    <div class="booking-image">
+                        <div class="booking-img-content">
+                            <h3>Reserve Your Experience</h3>
+                            <p>Book directly with us for the best rates and exclusive perks during your stay at Lumina
+                                Hotel & Spa.</p>
+                            <ul class="booking-perks">
+                                <li><i class="fas fa-check"></i> Best Rate Guarantee</li>
+                                <li><i class="fas fa-check"></i> Welcome Drink</li>
+                                <li><i class="fas fa-check"></i> Free Cancellation</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="booking-form-side">
+                        <div class="text-center booking-header">
+                            <h2 class="section-title">Book Your Stay</h2>
+                        </div>
+                        <form id="bookingForm" class="booking-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="name">Full Name</label>
+                                    <input type="text" id="name" name="name" required placeholder="John Doe">
+                                </div>
+                                <div class="form-group">
+                                    <label for="email">Email Address</label>
+                                    <input type="email" id="email" name="email" required placeholder="john@example.com">
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="phone">Phone Number</label>
+                                    <input type="tel" id="phone" name="phone" required placeholder="+1 234 567 8900">
+                                </div>
+                                <div class="form-group">
+                                    <label for="roomType">Room Type</label>
+                                    <select id="roomType" name="roomType" required>
+                                        <option value="">Select a Room</option>
+                                        <option value="single">Classic Single Room</option>
+                                        <option value="deluxe">Deluxe King Room</option>
+                                        <option value="family">Family Suite</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="checkIn">Check-in Date</label>
+                                    <input type="date" id="checkIn" name="checkIn" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="checkOut">Check-out Date</label>
+                                    <input type="date" id="checkOut" name="checkOut" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="requests">Special Requests</label>
+                                <textarea id="requests" name="requests" rows="3"
+                                    placeholder="Any special needs or preferences?"></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block btn-lg mt-4">Confirm Booking</button>
+                            <div id="formMessage" class="form-message"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="container">
+                <div class="text-center">
+                    <h2 class="section-title">Get In Touch</h2>
+                    <p class="section-subtitle">We're here to help with any questions you may have.</p>
+                </div>
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h3>Contact Information</h3>
+                        <p class="contact-desc">Reach out to our dedicated team via phone, email, or WhatsApp. We are
+                            available 24/7 to assist you.</p>
+
+                        <div class="contact-method">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Location</h4>
+                                <p>123 Luxury Avenue, Metropolis, NY 10001, USA</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-method">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Phone</h4>
+                                <p>+1 (234) 567-8900</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-method">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p>info@luminahotel.com</p>
+                            </div>
+                        </div>
+
+                        <div class="whatsapp-btn-wrapper mt-4">
+                            <a href="https://wa.me/12345678900" target="_blank" class="btn whatsapp-btn">
+                                <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="contact-map">
+                        <!-- Embedded Google Map -->
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d193595.15830869428!2d-74.119763973046!3d40.69766374874431!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c24fa5d33f083b%3A0xc80b8f06e177fe62!2sNew%20York%2C%20NY%2C%20USA!5e0!3m2!1sen!2s!4v1691234567890!5m2!1sen!2s"
+                            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-about">
+                <h3>Lumina</h3>
+                <p>Welcome to Lumina Hotel & Spa, where luxury meets comfort in the heart of the city.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#rooms">Rooms</a></li>
+                    <li><a href="#facilities">Facilities</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact Info</h4>
+                <p><i class="fas fa-map-marker-alt"></i> 123 Luxury Avenue, City, Country</p>
+                <p><i class="fas fa-phone"></i> +1 234 567 890</p>
+                <p><i class="fas fa-envelope"></i> info@luminahotel.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Lumina Hotel & Spa. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>
